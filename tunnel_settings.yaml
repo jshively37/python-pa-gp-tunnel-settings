@@ -1,0 +1,48 @@
+tunnel_profiles:
+  - name: "string"
+
+    authentication_override:
+      accept_cookie:
+        cookie_lifetime:
+          lifetime_in_days: 0
+          lifetime_in_hours: 0
+          lifetime_in_minutes: 0
+        cookie_encrypt_decrypt_cert: "string"
+        generate_cookie: true
+
+    no_direct_access_to_local_network: true
+
+    os:
+    # Possible values: [Android, Chrome, IoT, Linux, Mac, Windows, WindowsUWP, iOS]
+      - null
+
+    retrieve_framed_ip_address: true
+
+    source_address:
+      ip_address:
+        - "string"
+      region:
+        - "string"
+
+    source_user:
+      - "string"
+
+    split_tunneling:
+      access_route:
+        - "string"
+      exclude_access_route:
+        - "string"
+      exclude_applications:
+        - "string"
+      exclude_domains:
+        list:
+          - name: "string"
+            ports:
+              - 0
+      include_applications:
+        - "string"
+      include_domains:
+        list:
+          - name: "string"
+            ports:
+              - 0
